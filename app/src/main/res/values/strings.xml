@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TikTokUnfollower</string>
+    <string name="accessibility_service_label">TikTok Unfollower Automation</string>
+    <string name="accessibility_service_description">Reads TikTok Following list UI to automatically unfollow non-mutual accounts with human-like delays and whitelist protection.</string>
+</resources>
